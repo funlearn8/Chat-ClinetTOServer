@@ -51,7 +51,8 @@ void showCurrentUserData();
 int main(int argc, char **argv)
 {
     if (argc < 3)
-    {
+    {   
+        printf("----");
         cerr << "command invalid! example: ./ChatClient 127.0.0.1 6000" << endl;
         exit(-1);
     }
